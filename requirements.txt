@@ -62,3 +62,5 @@ url-normalize==4.0.0
 urllib3==2.8.0
 uvloop==0.23.0
 yarl==1.25.1
+onnxruntime==1.26.0
+tokenizers==0.23.3

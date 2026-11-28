@@ -610,7 +610,7 @@ async def sticker_removal(ctx: lb.MessageContext):
         await ctx.respond("A hiccup from discord's side, please try again")
 
 
-ECHO_MODES = {"Keven": "keven", "Grok": "grok", "Ushiromiya Battler": "umineko"}
+ECHO_MODES = {"Keven": "keven", "Grok": "grok", "Ushiromiya Battler": "umineko", "Beatrice": "beatrice"}
 MENTION = re.compile(r"<(@!?|#|@&)(\d+)>")
 
 

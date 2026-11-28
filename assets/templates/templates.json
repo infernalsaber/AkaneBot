@@ -58,5 +58,25 @@
       "colour": "#FFFFFF",
       "emoji": {"scale": 1.2, "drop": 0.25}
     }
+  },
+  "beatrice": {
+    "style": "beatrice",
+    "frames": "beatrice",
+    "fallback_frame": "def",
+    "refusals": {
+      "long": {"frame": "ikari", "text": "I'm not saying all that", "max_chars": 500},
+      "gibberish": {"frame": "akuwarai", "text": "Nice try buddy"}
+    },
+    "box": [112, 474, 1170, 698],
+    "sizes": [33, 30, 27, 24, 21],
+    "line_gap": 1.12,
+    "body": {
+      "font": {"file": "EBGaramond-VariableFont_wght.ttf", "fallback": "EBGaramond-VariableFont_wght.ttf", "weight": 450},
+      "colour": "#FFFFFF",
+      "red": "#FF3B3B",
+      "emoji": {"scale": 1.2, "drop": 0.25},
+      "style": {"outline": 1, "gradient": 0.66}
+    },
+    "end_mark": {"colour": "#9C9AA0", "scale": 0.6}
   }
 }
