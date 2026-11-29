@@ -19,6 +19,7 @@ services:
       - ./pictures:/app/pictures
       - ./config.json:/app/config.json
       - ./extensions:/app/extensions
+      - ./assets/templates:/app/assets/templates
     labels:
       icon: https://files.isaber.in/akanepfp.webp
 
