@@ -8,10 +8,8 @@ filter_unconventional = true
 protect_breaking_commits = true
 tag_pattern = "^[0-9]+\\.[0-9]+\\.[0-9]+$"
 commit_parsers = [
-  # Opt a commit out of the version bump (and so of its tag and GitHub release)
-  { message = "\\[skip release\\]", skip = true },
-  { body = "\\[skip release\\]", skip = true },
-  { message = "^(feat|fix|hotfix|bugfix|perf)", group = "Changes" },
+  # Only commits marked [release] bump the version (and so get a tag and GitHub release)
+  { message = "^(feat|fix|hotfix|bugfix|perf).*\\[release\\]", group = "Changes" },
   { message = ".*", skip = true },
 ]
 

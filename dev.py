@@ -19,6 +19,7 @@ from lightbulb.ext import tasks
 from watchfiles import PythonFilter, awatch
 
 from bot import bot
+from utils.user_install import allow_user_installs
 
 ROOT = Path(__file__).resolve().parent
 IGNORE = ["tests", "hakushin", "test.py", "dev.py"]
@@ -72,6 +73,7 @@ async def reload_plugins(changed: set[str]) -> None:
             log.error(f"Failed to load {ext}: {e!r}")
 
     await bot.sync_application_commands()
+    await allow_user_installs(bot)
     failures = f" ({len(failed)} failed: {', '.join(failed)})" if failed else ""
     log.info(
         f"Reloaded {len(EXTENSIONS) - len(failed)} extension(s) after changes to "

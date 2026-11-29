@@ -19,6 +19,7 @@ from utils.anilist_client import AniListClient
 from utils.mal_client import MalClient
 from utils.help import BotHelpCommand
 from utils.misc import verbose_timedelta
+from utils.user_install import allow_user_installs
 
 load_dotenv()
 
@@ -228,6 +229,11 @@ async def on_error(event: lb.CommandErrorEvent) -> None:
     else:
         ...
         # await event.context.respond("Unknown error")
+
+
+@bot.listen(lb.LightbulbStartedEvent)
+async def on_commands_synced(_: lb.LightbulbStartedEvent) -> None:
+    await allow_user_installs(bot)
 
 
 @bot.listen(hk.StartedEvent)

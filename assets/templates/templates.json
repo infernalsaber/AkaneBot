@@ -64,8 +64,8 @@
     "frames": "beatrice",
     "fallback_frame": "def",
     "refusals": {
-      "long": {"frame": "ikari", "text": "I'm not saying all that", "max_chars": 500},
-      "gibberish": {"frame": "akuwarai", "text": "Nice try buddy"}
+      "long": {"frame": "ikari", "text": "Even the Endless Witch has her limits!", "max_chars": 500},
+      "gibberish": {"frame": "akuwarai", "text": "<red>These runes of yours are no language, do better. Ahahahaaa</red>"}
     },
     "box": [112, 474, 1170, 698],
     "sizes": [33, 30, 27, 24, 21],
