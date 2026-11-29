@@ -71,6 +71,8 @@ $ mv env.template .env
 
 Now put your Discord Bot Token and [SauceNAO Token](https://saucenao.com/user.php) in the `.env` file
 
+To customise the echo/quote templates, copy `assets/templates/templates.example.json` to `assets/templates/templates.json` and edit it (the example is used if it's missing)
+
 ### Install dependencies
 
 Do

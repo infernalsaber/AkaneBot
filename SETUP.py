@@ -43,6 +43,8 @@ def main():
         shutil.copy("env.template", ".env")
     if not Path("config.json").exists():
         shutil.copy("config.template", "config.json")
+    if not Path("assets/templates/templates.json").exists():
+        shutil.copy("assets/templates/templates.example.json", "assets/templates/templates.json")
 
     if any(flag in sys.argv[1:] for flag in ["-d", "--dev"]):
         subprocess.run(

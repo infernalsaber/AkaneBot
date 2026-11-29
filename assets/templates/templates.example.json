@@ -24,7 +24,8 @@
       {"name": "keven", "avatar": "keven_avatar.png", "colour": "#006A4E", "rng": 4},
       {"name": "leven", "avatar": "leven_avatar.png", "colour": "#000000", "rng": 2},
       {"name": "geven", "avatar": "geven_avatar.png", "colour": "#F1C40F", "rng": 3},
-      {"name": "Noiven", "avatar": "noiven_avatar.png", "colour": "#D4AF37", "rng": 1}
+      {"name": "Noiven", "avatar": "noiven_avatar.png", "colour": "#D4AF37", "rng": 1},
+      {"name": "larpven", "avatar": "larpven_avatar.png", "colour": "#D8F26D", "rng": 3}
     ],
     "avatar": {"x": 32, "y": 24, "size": 80},
     "header_baseline": 55.5,

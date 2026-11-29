@@ -17,7 +17,10 @@ from utils.usercard import FONT_DIR, font, hex_to_rgb
 
 TEMPLATE_DIR = Path(__file__).resolve().parents[1] / "assets" / "templates"
 # Per-template layout, fonts, colours and images; font paths are relative to FONT_DIR, images to TEMPLATE_DIR
-TEMPLATES = json.loads((TEMPLATE_DIR / "templates.json").read_text())
+TEMPLATES_FILE = TEMPLATE_DIR / "templates.json"
+if not TEMPLATES_FILE.exists():
+    TEMPLATES_FILE = TEMPLATE_DIR / "templates.example.json"
+TEMPLATES = json.loads(TEMPLATES_FILE.read_text())
 # Site fonts (Chirp, gg sans) and Twemoji are kept locally here, gitignored
 VENDOR_DIR = FONT_DIR / "vendor"
 TWEMOJI_DIR = VENDOR_DIR / "twemoji"

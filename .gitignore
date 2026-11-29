@@ -21,3 +21,6 @@ assets/fonts/vendor/
 
 # Beatrice echo mode emotion model: exported locally, copied to the server by hand
 assets/models/
+
+# Echo render settings; copy from templates.example.json
+assets/templates/templates.json
